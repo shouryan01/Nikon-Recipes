@@ -4,6 +4,8 @@ A collection of all **142 Nikon Creative Picture Control recipes** (.NP3 / .NCP 
 
 Up to date as of Aug 19, 2026.
 
+> **Data audit:** See [`AUDIT.md`](AUDIT.md) for a cross-check of the 142 official `.NP3` files against Nikon Imaging Cloud (5 byte-identical clones with mismatched sliders, 1 duplicate `CineBias-CC`/`CineBias-WC` pair, 9 newer recipes not yet added, and expired preview URLs in `Preview All Recipes.md`).
+
 ---
 
 ## What Are Picture Control Recipes?
